@@ -2,7 +2,6 @@
 # include <iostream>
 int main()
 {
- std::cout << "Hello top-it!";
- std::cout <<"\n"; 
->>>>>>> top-it
+  std::cout << "Hello top-it!";
+  return 0;
 }
